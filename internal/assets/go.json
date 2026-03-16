@@ -159,5 +159,11 @@
     "prefix": "mmap",
     "body": "${1:name} := make(map[${2:KeyType}]${3:ValueType})",
     "description": "make map"
+  },
+
+  "Map Literal": {
+    "prefix": "mlit",
+    "body": "${1:name} := map[${2:KeyType}]${3:ValueType}{\n\t${4:key}: ${5:value},\n}",
+    "description": "map literal con clave y valor"
   }
 }
